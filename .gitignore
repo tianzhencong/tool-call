@@ -1,0 +1,4 @@
+gdpval-eval/.env
+gdpval-eval/__pycache__/
+gdpval-eval/**/*.pyc
+gdpval-eval/output/**/task_bundle.json
