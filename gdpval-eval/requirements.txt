@@ -1,0 +1,12 @@
+# GDPval-AA 评估依赖
+
+# Stirrup 框架（含 Docker 后端）
+stirrup[docker]
+
+# 数据集下载
+datasets
+httpx
+tqdm
+
+# 环境配置
+python-dotenv

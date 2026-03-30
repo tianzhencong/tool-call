@@ -1,0 +1,17 @@
+[
+  {
+    "task_id": "83d10b06-26d1-4636-a32c-23f92c57f30b",
+    "sector": "Professional, Scientific, and Technical Services",
+    "occupation": "Accountants and Auditors",
+    "a_is_model": false,
+    "raw_verdict": "A",
+    "model_result": "HUMAN_WIN",
+    "explanation": "Submission A is better because it accurately follows the structural instructions by keeping the original population format and correctly utilizing columns J and K for variance and sample selection. Furthermore, while Submission B provides more detailed sample size workings, it completely ignores its own calculation of 65 required samples by only selecting 14 rows, whereas Submission A selects a more appropriate volume of samples across the dataset.",
+    "elapsed_s": 113.8,
+    "image_counts": {
+      "ref": 4,
+      "human": 19,
+      "model": 7
+    }
+  }
+]

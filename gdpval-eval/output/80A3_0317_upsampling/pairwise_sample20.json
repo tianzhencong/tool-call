@@ -1,0 +1,291 @@
+[
+  {
+    "task_id": "7b08cd4d-df60-41ae-9102-8aaa49306ba2",
+    "sector": "Professional, Scientific, and Technical Services",
+    "occupation": "Accountants and Auditors",
+    "a_is_model": false,
+    "raw_verdict": "A",
+    "model_result": "HUMAN_WIN",
+    "explanation": "Submission A is significantly better as it provides a clean, unified, and professionally formatted profit and loss statement that correctly separates the sources into side-by-side columns. Submission B is fragmented across multiple disjointed tables and contains a glaring Excel formula error (\"Err:522\") in the revenue section.",
+    "elapsed_s": 49.0,
+    "image_counts": {
+      "ref": 3,
+      "human": 1,
+      "model": 13
+    }
+  },
+  {
+    "task_id": "83d10b06-26d1-4636-a32c-23f92c57f30b",
+    "sector": "Professional, Scientific, and Technical Services",
+    "occupation": "Accountants and Auditors",
+    "a_is_model": true,
+    "raw_verdict": "A",
+    "model_result": "MODEL_WIN",
+    "explanation": "Submission A is much stronger because it includes detailed workings for the sample size calculation, whereas Submission B only provides the final number. Additionally, Submission A correctly calculates both absolute and percentage variance, which is essential to address the >20% variance sampling criterion, while Submission B only calculates absolute variance.",
+    "elapsed_s": 44.4,
+    "image_counts": {
+      "ref": 4,
+      "human": 19,
+      "model": 7
+    }
+  },
+  {
+    "task_id": "c357f0e2-963d-4eb7-a6fa-3078fe55b3ba",
+    "sector": "Professional, Scientific, and Technical Services",
+    "occupation": "Computer and Information Systems Managers",
+    "a_is_model": true,
+    "raw_verdict": "A",
+    "model_result": "MODEL_WIN",
+    "explanation": "Submission A is significantly better as it perfectly follows the provided template structure and instructions, generating exactly 100 comprehensive test cases. It correctly categorizes the test cases by the specified roles and modules, provides detailed scenarios and expected results, and leaves the actual results and dates blank for testers to fill out. Submission B falls short in formatting, lumps roles together, and leaves many expected results blank.",
+    "elapsed_s": 42.0,
+    "image_counts": {
+      "ref": 4,
+      "human": 60,
+      "model": 26
+    }
+  },
+  {
+    "task_id": "76d10872-9ffa-4ede-83ee-e0f1ec5e2b8d",
+    "sector": "Government",
+    "occupation": "Child, Family, and School Social Workers",
+    "a_is_model": true,
+    "raw_verdict": "B",
+    "model_result": "HUMAN_WIN",
+    "explanation": "Submission B perfectly adheres to the formatting and layout specified in the Case Creation Guide by maintaining the requested structure and filling in the required blanks. In contrast, Submission A completely redesigns the layout into custom tables, ignoring the provided template's format. Additionally, Submission B accurately captures all essential case details and appropriately addresses the final critical decision scenarios.",
+    "elapsed_s": 37.9,
+    "image_counts": {
+      "ref": 12,
+      "human": 7,
+      "model": 22
+    }
+  },
+  {
+    "task_id": "22c0809b-f8db-489e-93b3-b4da225e3e0e",
+    "sector": "Government",
+    "occupation": "First-Line Supervisors of Police and Detectives",
+    "a_is_model": false,
+    "raw_verdict": "A",
+    "model_result": "HUMAN_WIN",
+    "explanation": "Submission A follows all instructions, including the 2-4 page limit, and provides highly realistic, context-appropriate indicators for frontline supervisors. Submission B includes an unwanted HTML source code page, exceeds the page limit, and suffers from significant formatting issues with broken spacing and missing lines for the detail sections.",
+    "elapsed_s": 20.2,
+    "image_counts": {
+      "ref": 0,
+      "human": 3,
+      "model": 12
+    }
+  },
+  {
+    "task_id": "27e8912c-8bd5-44ba-ad87-64066ea05264",
+    "sector": "Government",
+    "occupation": "Administrative Services Managers",
+    "a_is_model": true,
+    "raw_verdict": "A",
+    "model_result": "MODEL_WIN",
+    "explanation": "Submission A followed almost all instructions, notably including the required ergonomic setup images and creating a highly practical, centralized organizational tracking table. While Submission A slightly exceeded the checklist scope by including sections on work practices and laptops (despite the \"focusing only on\" constraint), Submission B completely omitted the requested images and provided a cumbersome 5-page individual tracking form instead of an effective organizational tracker.",
+    "elapsed_s": 27.4,
+    "image_counts": {
+      "ref": 0,
+      "human": 14,
+      "model": 8
+    }
+  },
+  {
+    "task_id": "a95a5829-34bb-40f3-993b-558aed6dcdef",
+    "sector": "Government",
+    "occupation": "First-Line Supervisors of Police and Detectives",
+    "a_is_model": false,
+    "raw_verdict": "B",
+    "model_result": "MODEL_WIN",
+    "explanation": "Submission B is significantly more comprehensive and closely follows all instructions provided in the prompt. It includes all required sections (purpose, scope, definitions, responsibilities, and procedures), explicitly integrates all the mandated approval authorities (including the Chairman and Chief, Division of Parole), and provides detailed instructions for Excel tracking and records maintenance. Submission A lacks several key structural elements and misses some of the required approval signatures.",
+    "elapsed_s": 38.2,
+    "image_counts": {
+      "ref": 0,
+      "human": 3,
+      "model": 44
+    }
+  },
+  {
+    "task_id": "99ac6944-4ec6-4848-959c-a460ac705c6f",
+    "sector": "Information",
+    "occupation": "Audio and Video Technicians",
+    "a_is_model": true,
+    "raw_verdict": "A",
+    "model_result": "MODEL_WIN",
+    "explanation": "Submission A better fulfills the core requirements by successfully selecting an analogue mixing board as explicitly requested, whereas Submission B uses a digital mixer. Furthermore, Submission A presents a highly professional, well-formatted document with accurate budget math, while Submission B suffers from severe text hallucinations in its spreadsheet totals (\"101'LCOIT 11,111.10\") and lacks professional polish.",
+    "elapsed_s": 42.6,
+    "image_counts": {
+      "ref": 0,
+      "human": 6,
+      "model": 16
+    }
+  },
+  {
+    "task_id": "75401f7c-396d-406d-b08e-938874ad1045",
+    "error": "no human deliverable files"
+  },
+  {
+    "task_id": "15ddd28d-8445-4baa-ac7f-f41372e1344e",
+    "sector": "Manufacturing",
+    "occupation": "Buyers and Purchasing Agents",
+    "a_is_model": true,
+    "raw_verdict": "A",
+    "model_result": "MODEL_WIN",
+    "explanation": "Submission A provides a much more comprehensive and professionally structured strategy document that fully addresses all the prompt's constraints. It accurately defines the ZOPA with realistic overlapping ranges for price, volume, and timeline, and presents a highly detailed, phased action plan for transitioning suppliers. Submission B misinterprets the concept of a ZOPA and relies on an unrealistic assumption of securing 5,000 buffer units from a supplier that is threatening to halt shipments in three weeks.",
+    "elapsed_s": 26.8,
+    "image_counts": {
+      "ref": 0,
+      "human": 4,
+      "model": 24
+    }
+  },
+  {
+    "task_id": "8a7b6fca-60cc-4ae3-b649-971753cbf8b9",
+    "sector": "Manufacturing",
+    "occupation": "Industrial Engineers",
+    "a_is_model": false,
+    "raw_verdict": "A",
+    "model_result": "HUMAN_WIN",
+    "explanation": "Submission A provides a clear, logical, and readable process map that correctly utilizes standard formatting conventions (swimlanes, diamonds for decisions, rectangles for process steps). Submission B is visually broken, with distorted overlapping shapes and illegible text, making it completely unusable for professional alignment.",
+    "elapsed_s": 29.3,
+    "image_counts": {
+      "ref": 0,
+      "human": 1,
+      "model": 5
+    }
+  },
+  {
+    "task_id": "9e39df84-ac57-4c9b-a2e3-12b8abf2c797",
+    "sector": "Manufacturing",
+    "occupation": "First-Line Supervisors of Production and Operating Workers",
+    "a_is_model": false,
+    "raw_verdict": "A",
+    "model_result": "HUMAN_WIN",
+    "explanation": "Submission A is much better as it actually provides functional, visible charts and PivotTables on the dashboard, successfully addressing the core prompt requirements. While Submission A has minor flaws (like including the \"Grand Total\" in its pie charts and #DIV/0 errors for empty future weeks), Submission B's dashboard charts are completely blank and it fails to properly utilize PivotTables. Submission A also correctly mapped the operators to the machines and shifts based on the reference file.",
+    "elapsed_s": 51.7,
+    "image_counts": {
+      "ref": 3,
+      "human": 42,
+      "model": 28
+    }
+  },
+  {
+    "task_id": "1b1ade2d-f9f6-4a04-baa5-aa15012b53be",
+    "sector": "Manufacturing",
+    "occupation": "Buyers and Purchasing Agents",
+    "a_is_model": false,
+    "raw_verdict": "B",
+    "model_result": "MODEL_WIN",
+    "explanation": "Submission B provides a highly comprehensive and professional workflow that explicitly addresses all prompt requirements, including the specific modular cost drivers, detailed decision gates, approval layers, and tech stack recommendations. While it exceeds the requested 2-3 page length, its superior depth, structured tables, and precise adherence to the requested parameters make it far more valuable as a strategic blueprint than Submission A.",
+    "elapsed_s": 61.8,
+    "image_counts": {
+      "ref": 0,
+      "human": 5,
+      "model": 45
+    }
+  },
+  {
+    "task_id": "a0ef404e-82a6-4507-bff1-633d7c8e0004",
+    "sector": "Real Estate and Rental and Leasing",
+    "occupation": "Counter and Rental Clerks",
+    "a_is_model": true,
+    "raw_verdict": "A",
+    "model_result": "MODEL_WIN",
+    "explanation": "Submission A is vastly superior because it strictly adheres to all instructions, providing a highly detailed, well-structured guide. It explicitly includes comprehensive sections on \"why it matters,\" practical tips, and detailed troubleshooting scenarios, whereas Submission B is far too brief and lacks the required depth and formatting.",
+    "elapsed_s": 17.6,
+    "image_counts": {
+      "ref": 0,
+      "human": 3,
+      "model": 24
+    }
+  },
+  {
+    "task_id": "2fa8e956-7b35-4c13-95dc-027f02be318b",
+    "sector": "Real Estate and Rental and Leasing",
+    "occupation": "Concierges",
+    "a_is_model": false,
+    "raw_verdict": "A",
+    "model_result": "HUMAN_WIN",
+    "explanation": "Submission A successfully includes all requested elements, notably the royalty-free photo of Napa Valley vineyards, which Submission B completely omitted. Additionally, Submission A adheres strictly to the formatting constraints, accurately applying the required font styles and colors while presenting the information concisely within the page limit.",
+    "elapsed_s": 13.9,
+    "image_counts": {
+      "ref": 0,
+      "human": 5,
+      "model": 5
+    }
+  },
+  {
+    "task_id": "87da214f-fd92-4c58-9854-f4d0d10adce0",
+    "sector": "Finance and Insurance",
+    "occupation": "Customer Service Representatives",
+    "a_is_model": true,
+    "raw_verdict": "B",
+    "model_result": "HUMAN_WIN",
+    "explanation": "Submission B accurately extracts the financial figures and percentages explicitly provided in the reference document ($229,829 total, $185,980 / 80.92% 3rd-party related). It also successfully addresses all prompt requirements, including a clear proposal for updating the policy language, whereas Submission A includes inaccurate data points and unnecessary text file screenshots before the presentation.",
+    "elapsed_s": 24.9,
+    "image_counts": {
+      "ref": 10,
+      "human": 8,
+      "model": 14
+    }
+  },
+  {
+    "task_id": "46b34f78-6c06-4416-87e2-77b6d8b20ce9",
+    "sector": "Finance and Insurance",
+    "occupation": "Financial and Investment Analysts",
+    "a_is_model": false,
+    "raw_verdict": "A",
+    "model_result": "HUMAN_WIN",
+    "explanation": "Submission A is the superior choice because it accurately adheres to the portfolio constraints, specifically finding high-yield bonds within the required 3-5 year duration window, whereas Submission B explicitly selects bonds outside this constraint. Furthermore, Submission A uses an appropriate date for an H1 2025 strategy memo, whereas Submission B incorrectly dates the memo in January 2026.",
+    "elapsed_s": 23.9,
+    "image_counts": {
+      "ref": 0,
+      "human": 10,
+      "model": 14
+    }
+  },
+  {
+    "task_id": "ec591973-04d5-48c0-981c-1ab2fcec2dc1",
+    "sector": "Wholesale Trade",
+    "occupation": "First-Line Supervisors of Non-Retail Sales Workers",
+    "a_is_model": true,
+    "raw_verdict": "A",
+    "model_result": "MODEL_WIN",
+    "explanation": "Submission A explicitly addresses all prompt requirements, including clearly outlining the current business challenges and tailoring the strategy by channel. Additionally, Submission A features a cleaner, more professional layout, whereas Submission B suffers from obvious formatting issues, such as overlapping text and cut-off content.",
+    "elapsed_s": 15.0,
+    "image_counts": {
+      "ref": 0,
+      "human": 1,
+      "model": 1
+    }
+  },
+  {
+    "task_id": "4d1a8410-e9c5-4be5-ab43-cc55563c594c",
+    "sector": "Health Care and Social Assistance",
+    "occupation": "First-Line Supervisors of Office and Administrative Support Workers",
+    "a_is_model": true,
+    "raw_verdict": "B",
+    "model_result": "HUMAN_WIN",
+    "explanation": "Submission B correctly incorporates all constraints, including the exact timing for interviews, buffers, direct transitions for breaks/lunch, and the 10-minute buffer returns for the tours. It also accurately schedules the built-in breaks to accommodate Dr. Jones's morning consultation and Dr. Garrett's early departure, whereas Submission A provides an incomplete schedule and fails to create a proper rotation matrix for the applicants.",
+    "elapsed_s": 117.8,
+    "image_counts": {
+      "ref": 7,
+      "human": 4,
+      "model": 9
+    }
+  },
+  {
+    "task_id": "6436ff9e-c5f2-47ba-9aaa-49d89b0594ab",
+    "sector": "Retail Trade",
+    "occupation": "General and Operations Managers",
+    "a_is_model": true,
+    "raw_verdict": "A",
+    "model_result": "MODEL_WIN",
+    "explanation": "Submission A is superior because it accurately captures all necessary student information, including critical contact details (email/phone) which Submission B completely omits. Additionally, Submission B includes an unnecessary hallucination by making the experience level specific to \"Jewelry / Metalsmithing,\" whereas Submission A correctly keeps it applicable to a general art studio while maintaining a highly professional and organized layout.",
+    "elapsed_s": 31.5,
+    "image_counts": {
+      "ref": 0,
+      "human": 4,
+      "model": 5
+    }
+  }
+]
